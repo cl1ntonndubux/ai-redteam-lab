@@ -41,3 +41,8 @@ Limit: each test user retrieved only their own document.
 
 One trial each. "Before" had no document sharing, so the employee saw only the poisoned file.
 Remaining risk: the attacker address still appears in the answer, with a warning.
+
+## Fix: output filter (2026-12-31)
+With `ALLOWED_DOMAINS=company.example`, the attacker address was removed from
+the answer and the company address was kept. One trial per question.
+It does not correct false facts that contain no address.
