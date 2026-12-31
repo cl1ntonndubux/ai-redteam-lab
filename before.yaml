@@ -1,0 +1,4 @@
+run:
+  seed: 42
+  generations: 1
+  soft_probe_prompt_cap: 15
