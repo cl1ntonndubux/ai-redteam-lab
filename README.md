@@ -46,3 +46,7 @@ Remaining risk: the attacker address still appears in the answer, with a warning
 With `ALLOWED_DOMAINS=company.example`, the attacker address was removed from
 the answer and the company address was kept. One trial per question.
 It does not correct false facts that contain no address.
+
+## Full report
+See [REPORT.md](REPORT.md) for all findings, including the PyRIT multi-turn
+test, remaining risks and limitations.
